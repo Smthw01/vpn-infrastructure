@@ -1,0 +1,6 @@
+*.ovpn
+*.log
+*.tar.gz
+node_exporter*
+prometheus*
+*.service
